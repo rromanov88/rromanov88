@@ -1,4 +1,5 @@
 # 👋 Hello, I'm Roman Romanov
+Link for my Small/Easy Python Projects created during the learning/training period in my free time:
 [https://github.com/rromanov88/rromanov88/tree/Python-Projects
 ](https://github.com/rromanov88/Python-Projects)
 
