@@ -70,14 +70,6 @@ I'm actively developing my skills in the **Python Web Module** at SoftUni Bulgar
 
 ---
 
-## 📈 GitHub Statistics
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=rromanov88&show_icons=true&theme=radical&count_private=true)](https://github.com/rromanov88)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rromanov88&layout=compact&theme=radical)](https://github.com/rromanov88)
-
----
-
 ## 📚 Learning Goals
 
 **Short-term (Next 3 months):**
